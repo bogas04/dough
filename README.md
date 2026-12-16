@@ -1,6 +1,6 @@
 # Dough
 
-A local-first personal wealth tracker. Formerly Stillwealth; existing backups remain compatible. No account, OAuth, backend, or Google configuration is required. Data is stored in this browser's IndexedDB. Use Settings & backup to export a plain JSON file and import it on another device. Import replaces the destination data; keep backups in a secure location. Clearing browser data or changing browsers can remove access to local data.
+A local-first personal wealth tracker. Formerly Stillwealth; existing backups remain compatible. No account, OAuth, backend, or Google configuration is required. Data is stored in this browser's IndexedDB. Use Settings & backup to export a plain JSON file and import it on another device. Import previews and then replaces the destination data; keep backups in a secure location. Clearing browser data or changing browsers can remove access to local data.
 
 ## Run locally
 
@@ -8,7 +8,7 @@ From this directory, run `npm start` (or `python3 -m http.server 8000`), then op
 
 ## MVP scope
 
-Create, edit, delete and check in on assets in INR, THB, EUR or USD. Set manual exchange rates, track liquidity and estimated recovery, and estimate EPF/FD accrual from the last confirmed balance. Export and restore all app data as JSON. Portfolio XIRR is displayed when sufficient dated cash flows exist in imported data; this MVP does not yet have a cash-flow editor. Rates are manually maintained, and no market data is fetched. Google Sheets sync, snapshots, projections, encrypted backups and automatic cross-device sync are future work. Returns use current manual exchange rates and interest estimates are illustrative, not official statements.
+Create, edit, delete and check in on assets in INR, THB, EUR or USD. Set manual exchange rates, track liquidity and estimated recovery, and estimate EPF/FD accrual from the last confirmed balance. Export and restore all app data as JSON. Dated investment and withdrawal cash flows can be recorded per asset, but XIRR is not displayed until return scope and history completeness can be established. Rates are manually maintained, and no market data is fetched. Google Sheets sync, snapshots, projections, encrypted backups and automatic cross-device sync are future work. Returns use current manual exchange rates and interest estimates are illustrative, not official statements.
 
 ## Monthly cash flow and runway
 
@@ -20,7 +20,7 @@ Use “Review scheduled items” to select and record past monthly occurrences. 
 
 ## Privacy and publishing
 
-The public `seed.json` contains fictional examples. Your `seed-private.json` and JSON backups are excluded by `.gitignore`. Never commit financial data, and review staged files before pushing. GitHub Pages serves public sites, including from private repositories when available. Each browser has separate local data; export a backup to move it between devices. The income target compares recorded expenses with income before taxes and is not a retirement readiness calculation.
+The public `seed.json` contains fictional examples. Your `seed-private.json` and JSON backups are excluded by `.gitignore`. Never commit financial data, and review staged files before pushing. GitHub Pages serves public sites, including from private repositories when available. Each browser has separate local data; export a backup to move it between devices. The income target compares recorded expenses with entered income without modeling taxes and is not a retirement readiness calculation.
 
 ## GitHub Pages
 
@@ -32,6 +32,6 @@ The `Deploy to GitHub Pages` workflow publishes only the static app on pushes to
 - [Calculations and limits](docs/calculations.md)
 - [Backups and deployment](docs/backup-and-deployment.md)
 
-Run `npm run check` to check JavaScript syntax.
+Run `npm run check` for syntax checks and automated tests (or `node --test tests/*.test.cjs`). GitHub Actions runs these checks before deployment and on pull requests.
 
 For a safe first look, use **Try it out** on an empty overview to load the fictional `seed.json`. This saves examples in the browser and is only available while all tracked data is empty. Use **Clear demo** to remove the demo entries and their linked records while keeping other entries.
