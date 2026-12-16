@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "currency": "INR",
+  "note": "Reference prices are plan-specific, checked on the date shown, and may change; enter your actual bill.",
+  "categories": [
+    {
+      "id": "housing",
+      "label": "Housing",
+      "items": [
+        {
+          "name": "Rent"
+        },
+        {
+          "name": "Home loan EMI"
+        },
+        {
+          "name": "Maintenance"
+        }
+      ]
+    },
+    {
+      "id": "utilities",
+      "label": "Utilities",
+      "items": [
+        {
+          "name": "Electricity"
+        },
+        {
+          "name": "Water"
+        },
+        {
+          "name": "Internet"
+        },
+        {
+          "name": "Mobile phone"
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "label": "Transport & travel",
+      "items": [
+        {
+          "name": "Travel pass"
+        },
+        {
+          "name": "Fuel"
+        },
+        {
+          "name": "Taxi and rides"
+        }
+      ]
+    },
+    {
+      "id": "consumables",
+      "label": "Food & consumables",
+      "items": [
+        {
+          "name": "Groceries"
+        },
+        {
+          "name": "Dining out"
+        },
+        {
+          "name": "Household supplies"
+        }
+      ]
+    },
+    {
+      "id": "subscriptions",
+      "label": "Subscriptions",
+      "items": [
+        {
+          "name": "Netflix"
+        },
+        {
+          "name": "Google One"
+        },
+        {
+          "name": "Microsoft 365",
+          "suggested_amount": 689,
+          "plan": "Personal, monthly (India)",
+          "checked_on": "2026-12-16",
+          "source": "https://www.microsoft.com/en-in/microsoft-365/buy/compare-all-microsoft-365-products"
+        },
+        {
+          "name": "YouTube"
+        },
+        {
+          "name": "Prime"
+        },
+        {
+          "name": "Apple Plus"
+        }
+      ]
+    },
+    {
+      "id": "memberships",
+      "label": "Memberships & classes",
+      "items": [
+        {
+          "name": "Gym"
+        },
+        {
+          "name": "Classes"
+        }
+      ]
+    },
+    {
+      "id": "mental_health",
+      "label": "Mental health",
+      "items": [
+        {
+          "name": "Therapy"
+        },
+        {
+          "name": "Yoga"
+        }
+      ]
+    },
+    {
+      "id": "physical_health",
+      "label": "Physical health",
+      "items": [
+        {
+          "name": "Physiotherapy"
+        },
+        {
+          "name": "Massage"
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "label": "Other",
+      "items": [
+        {
+          "name": "Other expense"
+        }
+      ]
+    }
+  ]
+}
