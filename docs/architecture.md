@@ -4,7 +4,7 @@ Dough is a static, local-first application. It has no backend, account, OAuth ha
 
 The original design proposed Google Sheets sync via OAuth. The MVP intentionally omits it; Google Sheets is future work, not a background integration. Market prices and currency rates are manually maintained. FX settings store units of each currency per INR; conversions use the current saved rates.
 
-The data format retains Stillwealth identifiers and version 1 JSON backup compatibility after the Dough rename. IndexedDB and service worker names remain unchanged to preserve existing data and upgrade the existing cache. Personal financial data is never included as sample data in the public repository. `.gitignore` excludes seed files and JSON backups.
+The data format retains Stillwealth identifiers and version 1 JSON backup compatibility after the Dough rename. IndexedDB and service worker names remain unchanged to preserve existing data and upgrade the existing cache. `seed.json` contains fictional examples, offered only when the app has no tracked data. Personal financial data is never included in the public repository. `.gitignore` excludes `seed-private.json` and JSON backups.
 
 ## Interface
 

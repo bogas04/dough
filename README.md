@@ -20,11 +20,11 @@ Use “Review scheduled items” to select and record past monthly occurrences. 
 
 ## Privacy and publishing
 
-Personal seed files and JSON backups are excluded by `.gitignore`. Never commit financial data, and review staged files before pushing. GitHub Pages serves public sites, including from private repositories when available. Each browser has separate local data; export a backup to move it between devices. The income target compares recorded expenses with income before taxes and is not a retirement readiness calculation.
+The public `seed.json` contains fictional examples. Your `seed-private.json` and JSON backups are excluded by `.gitignore`. Never commit financial data, and review staged files before pushing. GitHub Pages serves public sites, including from private repositories when available. Each browser has separate local data; export a backup to move it between devices. The income target compares recorded expenses with income before taxes and is not a retirement readiness calculation.
 
 ## GitHub Pages
 
-The `Deploy to GitHub Pages` workflow publishes only the static app on pushes to `main`. In the repository's Settings → Pages, set the build and deployment source to **GitHub Actions**. A public Pages site serves the app code publicly; browser data is stored separately on each device. Personal seed and backup files are excluded from the repository and deployment.
+The `Deploy to GitHub Pages` workflow publishes only the static app on pushes to `main`. In the repository's Settings → Pages, set the build and deployment source to **GitHub Actions**. A public Pages site serves the app code publicly; browser data is stored separately on each device. `seed.json` is fictional demo data; private seed and backup files are excluded from the repository and deployment.
 
 ## Documentation
 
@@ -33,3 +33,5 @@ The `Deploy to GitHub Pages` workflow publishes only the static app on pushes to
 - [Backups and deployment](docs/backup-and-deployment.md)
 
 Run `npm run check` to check JavaScript syntax.
+
+For a safe first look, use **Try it out** on an empty overview to load the fictional `seed.json`. This saves examples in the browser and is only available while all tracked data is empty. Use **Clear demo** to remove the demo entries and their linked records while keeping other entries.

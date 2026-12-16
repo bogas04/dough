@@ -1,0 +1,22 @@
+{
+  "format": "stillwealth",
+  "version": 1,
+  "description": "Fictional sample data for trying Dough. Not financial advice.",
+  "assets": [
+    {"asset_id":"demo-fund","name":"Example index fund","category":"MUTUAL_FUND","currency":"INR","liquidity_tier":"LIQUID","current_value":650000,"invested_principal":500000,"expected_recovery_pct":100,"interest_rate_pa":null,"ticker_or_code":"","notes":"Fictional example","is_dormant":false,"last_updated":"2026-01-01T00:00:00Z"},
+    {"asset_id":"demo-bank","name":"Everyday savings","category":"BANK_ACCOUNT","currency":"INR","liquidity_tier":"LIQUID","current_value":300000,"invested_principal":300000,"expected_recovery_pct":100,"interest_rate_pa":null,"ticker_or_code":"","notes":"Fictional example","is_dormant":false,"last_updated":"2026-01-01T00:00:00Z"},
+    {"asset_id":"demo-retirement","name":"Retirement account","category":"NPS","currency":"INR","liquidity_tier":"LOCKED","current_value":400000,"invested_principal":350000,"expected_recovery_pct":100,"interest_rate_pa":null,"ticker_or_code":"","notes":"Fictional example","is_dormant":false,"last_updated":"2026-01-01T00:00:00Z"},
+    {"asset_id":"demo-deposit","name":"Rental deposit","category":"ILLIQUID_DEPOSIT","currency":"INR","liquidity_tier":"ILLIQUID","current_value":100000,"invested_principal":100000,"expected_recovery_pct":100,"interest_rate_pa":null,"ticker_or_code":"","notes":"Fictional example","is_dormant":false,"last_updated":"2026-01-01T00:00:00Z"},
+    {"asset_id":"demo-stock","name":"Example shares","category":"STOCK","currency":"INR","liquidity_tier":"LIQUID","current_value":200000,"invested_principal":170000,"expected_recovery_pct":100,"interest_rate_pa":null,"ticker_or_code":"","notes":"Fictional example","is_dormant":false,"last_updated":"2026-01-01T00:00:00Z"}
+  ],
+  "cashflows": [], "plans": [], "snapshots": [], "occurrences": [],
+  "monthly_items": [
+    {"id":"demo-income","name":"Monthly income","kind":"income","amount":120000,"currency":"INR"},
+    {"id":"demo-rent","name":"Rent","kind":"expense","category":"housing","amount":25000,"currency":"INR"},
+    {"id":"demo-food","name":"Groceries","kind":"expense","category":"consumables","amount":12000,"currency":"INR"},
+    {"id":"demo-travel","name":"Transport","kind":"expense","category":"transport","amount":5000,"currency":"INR"},
+    {"id":"demo-utilities","name":"Utilities","kind":"expense","category":"utilities","amount":4000,"currency":"INR"},
+    {"id":"demo-subscription","name":"Subscriptions","kind":"expense","category":"subscriptions","amount":1500,"currency":"INR"}
+  ],
+  "settings": {"base":"INR","rates":{"INR":1,"THB":0.41,"EUR":0.011,"USD":0.012}}
+}
