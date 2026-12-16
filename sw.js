@@ -1,4 +1,4 @@
-const CACHE = 'stillwealth-v12';
+const CACHE = 'stillwealth-v13';
 const FILES = ['./', './index.html', './src/app.js', './src/style.css', './src/illustrations.svg', './manifest.webmanifest', './icon.svg', './data/expense-catalog.json'];
 self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES))));
 self.addEventListener('activate', event => event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('stillwealth-') && key !== CACHE).map(key => caches.delete(key))))));

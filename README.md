@@ -21,3 +21,7 @@ Use “Review scheduled items” to select and record past monthly occurrences. 
 ## Privacy and publishing
 
 Personal seed files and JSON backups are excluded by `.gitignore`. Never commit financial data, and review staged files before pushing. GitHub Pages serves public sites, including from private repositories when available. Each browser has separate local data; export a backup to move it between devices. The income target compares recorded expenses with income before taxes and is not a retirement readiness calculation.
+
+## GitHub Pages
+
+The `Deploy to GitHub Pages` workflow publishes only the static app on pushes to `main`. In the repository's Settings → Pages, set the build and deployment source to **GitHub Actions**. A public Pages site serves the app code publicly; browser data is stored separately on each device. Personal seed and backup files are excluded from the repository and deployment.

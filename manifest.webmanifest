@@ -1,1 +1,1 @@
-{"name":"Dough","short_name":"Dough","description":"A private, local-first wealth tracker","start_url":"./","scope":"./","display":"standalone","background_color":"#f5f5ef","theme_color":"#172b27","icons":[{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
+{"name":"Dough","short_name":"Dough","description":"A private, local-first wealth tracker","start_url":"./","scope":"./","display":"standalone","background_color":"#fbf6ee","theme_color":"#704833","icons":[{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
